@@ -262,7 +262,7 @@ importers:
         version: 5.1.2(vite@8.4.5(esbuild@0.28.2))
       wrangler:
         specifier: ^4.37.0
-        version: 4.176.1(vitest@5.1.2(vite@8.4.5(esbuild@0.28.2)))
+        version: 4.176.2(vitest@5.1.2(vite@8.4.5(esbuild@0.28.2)))
       zustand:
         specifier: ^5.0.2
         version: 5.1.0(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
@@ -1919,8 +1919,8 @@ packages:
     resolution: {integrity: sha512-ZDY+bPm5zTTF+YpCrAU9nK0UgICYPT0QtT1NZWFv4s++TNkcgVaT0g6+4R2uI4MjQjzysHB1zxuWL50hzaeXiw==}
     engines: {node: '>= 0.6'}
 
-  miniflare@5.20261217.0:
-    resolution: {integrity: sha512-wpIQvRCFL5wXPAOHD9ncCY37why2rKXOAfE2Dw1CFy0wGopnzp/NoIzyUGYDOPB+vaedLBl4p8TMIo1ZohEbmg==}
+  miniflare@5.20261217.1:
+    resolution: {integrity: sha512-xNIKST4w1j9IE/NVn+WCTErvaoPL7MhU+SWT/yEg04roRe7DhbwrS7dktBoX7RAMH5Sl4kdO/uX1edZnnQNAQQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -2491,8 +2491,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.176.1:
-    resolution: {integrity: sha512-17/fz09aJKNA2PEiitcJMbwgDmUaiX6kFqvBKBsK5w6oCZBcb+rtVD1vvlcqFaZ91HiXCOhK6GnW24LTigo6uw==}
+  wrangler@4.176.2:
+    resolution: {integrity: sha512-3u1e4YVqKK7C2ZKxEvH4FgvciYjiYoxa9Ahz0mW31hkAr+lOQF/o39kTLZtColyblehCitPF/F0Id3QPevaH0A==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -4192,7 +4192,7 @@ snapshots:
     dependencies:
       mime-db: 1.52.0
 
-  miniflare@5.20261217.0:
+  miniflare@5.20261217.1:
     dependencies:
       '@cloudflare/workers-types': 5.20261217.1
       '@cspotcode/source-map-support': 0.8.1
@@ -4815,7 +4815,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261217.1
       '@cloudflare/workerd-windows-64': 1.20261217.1
 
-  wrangler@4.176.1(vitest@5.1.2(vite@8.4.5(esbuild@0.28.2))):
+  wrangler@4.176.2(vitest@5.1.2(vite@8.4.5(esbuild@0.28.2))):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261217.1)
@@ -4826,7 +4826,7 @@ snapshots:
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261217.0
+      miniflare: 5.20261217.1
       path-to-regexp: 6.3.0
       undici: 8.13.1
       unenv: 2.0.0-rc.24
